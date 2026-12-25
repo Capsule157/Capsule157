@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey folks, I'm Capsule157 🔥
 
-<!--
-**Capsule157/Capsule157** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · Exploring AI/ML
 
-Here are some ideas to get you started:
+**Tech I use:** `Rust` · `JavaScript & React` · `Julia` · `Perl` · `SQL`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Enjoys traveling. Always up for a good book recommendation.
+
+**These days:** Learning Elixir and Ruby; Exploring performance.
+
+**Languages:** Native Italian, learning Greek
+
+**Quick intro:** Product engineer · C#.
+
+Happy coding!
